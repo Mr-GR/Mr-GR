@@ -10,10 +10,10 @@
     <circle cx="63" cy="24.5" r="6" fill="#28C840"/>
     <text x="450" y="30" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="16" fill="#C9D1D9">manny — zsh</text>
     <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#E6EDF3" font-size="17">
-      <text x="20" y="91" font-size="19" fill="#7EE787">manny@github:~$ whoami</text>
+      <text x="20" y="91" font-size="19" fill="#7EE787">Mr-GR@github:~$ whoami</text>
       <text x="20" y="139" font-size="24" font-weight="600">Manuel Guevara Reyes</text>
       <text x="20" y="183" font-size="19" fill="#8B949E">Staff Software Engineer</text>
-      <text x="20" y="230" font-size="19" fill="#7EE787">manny@github:~$ cat about.yml</text>
+      <text x="20" y="230" font-size="19" fill="#7EE787">Mr-GR@github:~$ cat about.yml</text>
       <g font-size="17">
         <text x="20" y="271">location:</text><text x="122" y="271">Atlanta, Georgia</text>
         <text x="20" y="295">company:</text><text x="122" y="295">Assurant Labs</text>
@@ -30,7 +30,7 @@
         <text x="29" y="607">ai:</text><text x="139" y="607">[LLMs, RAG, MCP, Vector Search]</text>
         <text x="29" y="631">cloud:</text><text x="139" y="631">[AWS, Docker, Kubernetes]</text>
       </g>
-      <text x="20" y="674" font-size="19" fill="#7EE787">manny@github:~$ ls links/</text>
+      <text x="20" y="674" font-size="19" fill="#7EE787">Mr-GR@github:~$ ls links/</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="899" height="699" rx="12" fill="none" stroke="#30363D"/>
