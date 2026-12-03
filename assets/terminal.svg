@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Manuel Guevara Reyes — Staff Software Engineer</title>
+  <desc id="desc">Terminal-style profile. Atlanta, Georgia. Assurant Labs. M.S. Data Science and Analytics. U.S. Marine Corps Veteran. Focus: Backend Engineering, AI Infrastructure, Developer Experience, Distributed Systems. Stack: Python, Ruby, TypeScript, SQL, Rails, FastAPI, PostgreSQL, LLMs, RAG, MCP, Vector Search, AWS, Docker, Kubernetes.</desc>
+  <defs><clipPath id="window"><rect x="0.5" y="0.5" width="899" height="699" rx="12"/></clipPath></defs>
+  <g clip-path="url(#window)">
+    <rect width="900" height="700" fill="#0D1117"/>
+    <rect width="900" height="49" fill="#161B22"/>
+    <circle cx="21" cy="24.5" r="6" fill="#FF5F57"/>
+    <circle cx="42" cy="24.5" r="6" fill="#FEBC2E"/>
+    <circle cx="63" cy="24.5" r="6" fill="#28C840"/>
+    <text x="450" y="30" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="16" fill="#C9D1D9">manny — zsh</text>
+    <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#E6EDF3" font-size="17">
+      <text x="20" y="91" font-size="19" fill="#7EE787">manny@github:~$ whoami</text>
+      <text x="20" y="139" font-size="24" font-weight="600">Manuel Guevara Reyes</text>
+      <text x="20" y="183" font-size="19" fill="#8B949E">Staff Software Engineer</text>
+      <text x="20" y="230" font-size="19" fill="#7EE787">manny@github:~$ cat about.yml</text>
+      <g font-size="17">
+        <text x="20" y="271">location:</text><text x="122" y="271">Atlanta, Georgia</text>
+        <text x="20" y="295">company:</text><text x="122" y="295">Assurant Labs</text>
+        <text x="20" y="319">education:</text><text x="122" y="319">M.S. Data Science &amp; Analytics</text>
+        <text x="20" y="343">background:</text><text x="122" y="343">U.S. Marine Corps Veteran</text>
+        <text x="20" y="391">focus:</text>
+        <text x="29" y="415">- Backend Engineering</text>
+        <text x="29" y="439">- AI Infrastructure</text>
+        <text x="29" y="463">- Developer Experience</text>
+        <text x="29" y="487">- Distributed Systems</text>
+        <text x="20" y="535">stack:</text>
+        <text x="29" y="559">languages:</text><text x="139" y="559">[Python, Ruby, TypeScript, SQL]</text>
+        <text x="29" y="583">backend:</text><text x="139" y="583">[Rails, FastAPI, PostgreSQL]</text>
+        <text x="29" y="607">ai:</text><text x="139" y="607">[LLMs, RAG, MCP, Vector Search]</text>
+        <text x="29" y="631">cloud:</text><text x="139" y="631">[AWS, Docker, Kubernetes]</text>
+      </g>
+      <text x="20" y="674" font-size="19" fill="#7EE787">manny@github:~$ ls links/</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="699" rx="12" fill="none" stroke="#30363D"/>
+</svg>
